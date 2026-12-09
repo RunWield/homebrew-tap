@@ -1,8 +1,8 @@
 {
     "testOnly": false,
     "wldTag": "v0.15.0",
-    "mnemotecaTag": "v0.3.4",
-    "generatedAt": "2026-11-22T06:16:27.878Z",
+    "mnemotecaTag": "v0.4.0",
+    "generatedAt": "2026-12-09T04:08:40Z",
     "formulas": [
         "Formula/wld.rb",
         "Formula/mnemoteca.rb"
