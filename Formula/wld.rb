@@ -6,11 +6,11 @@ class Wld < Formula
   license "MIT"
 
   if Hardware::CPU.arm?
-    url "https://github.com/RunWield/runwield/releases/download/v0.16.2/wld-v0.16.2-darwin-arm64.tar.gz"
-    sha256 "148b1d4cd4f2ad537cfe4879f2dff6b9dbf2716f1174b757eb01d50b4a96595d"
+    url "https://github.com/RunWield/runwield/releases/download/v0.16.3/wld-v0.16.3-darwin-arm64.tar.gz"
+    sha256 "b06c6bf26e44873559f7bd82da2f013110bed1539b904a82889d7dd6bf7b7bf5"
   else
-    url "https://github.com/RunWield/runwield/releases/download/v0.16.2/wld-v0.16.2-darwin-x64.tar.gz"
-    sha256 "eafd2daa5f7e67e3cfe2ab4a9bba7c365f90a6401f0341cdc2cdadf9518e22ac"
+    url "https://github.com/RunWield/runwield/releases/download/v0.16.3/wld-v0.16.3-darwin-x64.tar.gz"
+    sha256 "cc78884f07f6356050616536ac9c0283cfe1bde4a668c7512bdb060339bfbd3a"
   end
 
   depends_on "1broseidon/tap/cymbal"
